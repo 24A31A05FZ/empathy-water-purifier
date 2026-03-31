@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register — Empathy Water Purifier</title>
+  <meta name="description" content="Create your Empathy Water Purifier account and get access to clean water installation, maintenance, and filter services." />
+  <link rel="stylesheet" href="css/auth.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💧</text></svg>" />
+</head>
+<body>
+
+  <div class="auth-layout">
+
+    <!-- ===========================
+         LEFT: Visual Panel
+         =========================== -->
+    <div class="auth-visual">
+      <div class="auth-visual-bg" style="background-image: url('images/village-environment.png');"></div>
+      <div class="auth-visual-overlay"></div>
+
+      <div class="auth-visual-content">
+        <!-- Logo -->
+        <a href="./index.html" class="auth-logo">
+          <div class="logo-icon">💧</div>
+          <span>Empathy Water</span>
+        </a>
+
+        <!-- Main Body -->
+        <div class="auth-visual-body">
+          <h2>Join <span>15,000+</span><br />Families With<br />Clean Water</h2>
+          <p>Register today and get your first installation service completely FREE. Safe, pure water delivered to your village doorstep.</p>
+
+          <div class="auth-features">
+            <div class="auth-feature">
+              <div class="auth-feature-icon">🆓</div>
+              <div class="auth-feature-text">Free first installation (worth ₹799)</div>
+            </div>
+            <div class="auth-feature">
+              <div class="auth-feature-icon">⚡</div>
+              <div class="auth-feature-text">48-hour service guarantee</div>
+            </div>
+            <div class="auth-feature">
+              <div class="auth-feature-icon">🔒</div>
+              <div class="auth-feature-text">Secure account with service history</div>
+            </div>
+            <div class="auth-feature">
+              <div class="auth-feature-icon">📱</div>
+              <div class="auth-feature-text">Book & track services from dashboard</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial -->
+        <div class="auth-testimonial">
+          <p>"Registering was so easy! The technician came the next day and we have been enjoying clean water ever since. God bless this company."</p>
+          <div class="auth-testimonial-author">
+            <div class="auth-testimonial-avatar">GD</div>
+            <div class="auth-testimonial-info">
+              <strong>Geeta Devi</strong>
+              <span>📍 Vaishali, Bihar</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===========================
+         RIGHT: Form Panel
+         =========================== -->
+    <div class="auth-form-panel">
+      <div class="auth-form-wrapper">
+
+        <a href="./index.html" class="back-home">← Back to Home</a>
+
+        <div class="auth-form-header">
+          <div class="badge">🆕 New Account</div>
+          <h1>Create Account</h1>
+          <p>Join the Empathy family. It's free and takes just 60 seconds.</p>
+        </div>
+
+        <!-- Alert area -->
+        <div class="auth-alert" id="registerAlert" role="alert"></div>
+
+        <form class="auth-form" id="registerForm" novalidate>
+
+          <!-- Full Name -->
+          <div class="form-group">
+            <label for="regName">Full Name *</label>
+            <div class="input-icon-wrap">
+              <span class="input-icon">👤</span>
+              <input
+                type="text"
+                id="regName"
+                name="name"
+                placeholder="Your full name"
+                autocomplete="name"
+                required
+              />
+            </div>
+            <div class="form-error-msg" id="regNameErr"></div>
+          </div>
+
+          <!-- Email -->
+          <div class="form-group">
+            <label for="regEmail">Email Address *</label>
+            <div class="input-icon-wrap">
+              <span class="input-icon">📧</span>
+              <input
+                type="email"
+                id="regEmail"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <div class="form-error-msg" id="regEmailErr"></div>
+          </div>
+
+          <!-- Phone -->
+          <div class="form-group">
+            <label for="regPhone">Mobile Number *</label>
+            <div class="input-icon-wrap">
+              <span class="input-icon">📱</span>
+              <input
+                type="tel"
+                id="regPhone"
+                name="phone"
+                placeholder="10-digit mobile number"
+                autocomplete="tel"
+                maxlength="10"
+                required
+              />
+            </div>
+            <div class="form-error-msg" id="regPhoneErr"></div>
+          </div>
+
+          <!-- Password -->
+          <div class="form-group">
+            <label for="regPassword">Password *</label>
+            <div class="input-icon-wrap">
+              <span class="input-icon">🔒</span>
+              <input
+                type="password"
+                id="regPassword"
+                name="password"
+                placeholder="Minimum 6 characters"
+                autocomplete="new-password"
+                required
+              />
+              <button type="button" class="pass-toggle" aria-label="Show password">👁️</button>
+            </div>
+            <div class="form-error-msg" id="regPasswordErr"></div>
+          </div>
+
+          <!-- Confirm Password -->
+          <div class="form-group">
+            <label for="regConfirm">Confirm Password *</label>
+            <div class="input-icon-wrap">
+              <span class="input-icon">🔑</span>
+              <input
+                type="password"
+                id="regConfirm"
+                name="confirm"
+                placeholder="Re-enter your password"
+                autocomplete="new-password"
+                required
+              />
+              <button type="button" class="pass-toggle" aria-label="Show confirm password">👁️</button>
+            </div>
+            <div class="form-error-msg" id="regConfirmErr"></div>
+          </div>
+
+          <!-- Terms -->
+          <div class="form-check">
+            <input type="checkbox" id="termsCheck" />
+            <label for="termsCheck">
+              I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a> of Empathy Water Purifier.
+            </label>
+          </div>
+
+          <button type="submit" class="btn-auth" id="registerBtn">
+            Create Account →
+          </button>
+
+        </form>
+
+        <div class="auth-switch">
+          Already have an account? <a href="./login.html">Sign In →</a>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

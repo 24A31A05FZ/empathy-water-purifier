@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Empathy Water Purifier — Pure Water for Every Home</title>
+  <meta name="description" content="Empathy Water Purifier brings safe, clean drinking water to rural and semi-urban families across India. Installation, maintenance, and filter replacement services." />
+  <meta name="keywords" content="water purifier, rural water, clean water India, RO purifier, water filter service" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- Favicon emoji fallback -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💧</text></svg>" />
+</head>
+<body>
+
+  <!-- =====================
+       NAVBAR
+       ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <!-- Logo -->
+        <a href="./index.html" class="nav-logo">
+          <div class="logo-icon">💧</div>
+          <span>Empathy Water</span>
+        </a>
+
+        <!-- Desktop Links -->
+        <ul class="nav-links">
+          <li><a href="#home" class="active" id="navHome">Home</a></li>
+          <li><a href="#services" id="navServices">Services</a></li>
+          <li><a href="#contact" id="navContact">Contact</a></li>
+          <li><a href="./register.html" id="navRegister">Register</a></li>
+          <li><a href="./login.html" id="navLogin">Login</a></li>
+          <li><a href="./dashboard.html" id="navDash" style="color:var(--primary); font-weight:700;">Dashboard</a></li>
+        </ul>
+
+        <!-- Desktop CTA -->
+        <div class="nav-cta" id="navAuthArea">
+          <a href="./login.html" class="nav-login">Sign In</a>
+          <a href="./register.html" class="btn btn-primary" style="padding:10px 22px; font-size:0.88rem;">Get Started</a>
+        </div>
+
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#home">🏠 Home</a>
+      <a href="#services">🔧 Services</a>
+      <a href="#contact">📞 Contact</a>
+      <a href="./register.html">🆕 Register</a>
+      <a href="./login.html">🔐 Sign In</a>
+      <a href="./dashboard.html">📊 Dashboard</a>
+    </div>
+  </nav>
+
+  <!-- =====================
+       HERO SECTION
+       ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="badge hero-badge">🌊 Trusted Since 2018</div>
+
+        <h1 class="hero-title">
+          Pure Water for<br />
+          <span>Every Home</span>
+        </h1>
+
+        <p class="hero-desc">
+          Bringing safe, clean, and affordable drinking water to rural and semi-urban families across India. Your health is our mission.
+        </p>
+
+        <div class="hero-actions">
+          <a href="register.html" class="btn btn-white">
+            💧 Get Pure Water Today
+          </a>
+          <a href="#services" class="btn" style="background:rgba(255,255,255,0.15); color:#fff; border: 1.5px solid rgba(255,255,255,0.4); backdrop-filter:blur(8px);">
+            Explore Services
+          </a>
+        </div>
+
+        <!-- Stats -->
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-number" data-count="15000" data-suffix="+">0</div>
+            <div class="stat-label">Families Served</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-count="200" data-suffix="+">0</div>
+            <div class="stat-label">Villages Covered</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-count="98" data-suffix="%">0</div>
+            <div class="stat-label">Satisfaction Rate</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-count="7" data-suffix=" Yrs">0</div>
+            <div class="stat-label">Of Experience</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      Scroll
+    </div>
+  </section>
+
+  <!-- =====================
+       ABOUT SECTION
+       ===================== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Image Side -->
+        <div class="about-image-wrap reveal-left">
+          <img
+            src="images/village-environment.png"
+            alt="Rural village environment in India"
+            class="about-image-main"
+          />
+          <div class="about-image-badge">
+            <strong>15K+</strong>
+            <span>Happy Families</span>
+          </div>
+        </div>
+
+        <!-- Text Side -->
+        <div class="about-text reveal-right">
+          <div class="badge">🌿 Our Story</div>
+          <h2 class="section-title">
+            Water Is Life.<br />
+            We Make It Safe.
+          </h2>
+          <p class="section-subtitle">
+            Founded in 2018, Empathy Water Purifier was born from a simple truth — millions of rural families in India still lack access to safe drinking water. We set out to change that, one village at a time.
+          </p>
+          <p class="section-subtitle" style="margin-top:0;">
+            Our team of certified technicians travels to the remotest corners, installing and maintaining high-quality water purifiers at prices every family can afford.
+          </p>
+
+          <div class="about-points">
+            <div class="about-point">
+              <div class="about-point-icon">🏡</div>
+              <div class="about-point-text">
+                <strong>Rural-First Approach</strong>
+                <span>Designed specifically for the needs of villages and small towns.</span>
+              </div>
+            </div>
+            <div class="about-point">
+              <div class="about-point-icon">💰</div>
+              <div class="about-point-text">
+                <strong>Affordable Pricing</strong>
+                <span>Plans starting at ₹299/month — no hidden charges ever.</span>
+              </div>
+            </div>
+            <div class="about-point">
+              <div class="about-point-icon">🛡️</div>
+              <div class="about-point-text">
+                <strong>Certified & Trusted</strong>
+                <span>BIS certified purifiers with ISO 9001:2015 service standards.</span>
+              </div>
+            </div>
+            <div class="about-point">
+              <div class="about-point-icon">📞</div>
+              <div class="about-point-text">
+                <strong>24/7 Support</strong>
+                <span>Our helpline is always open — even on weekends and festivals.</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="register.html" class="btn btn-primary">Join Our Family →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================
+       SERVICES SECTION
+       ===================== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="services-header reveal">
+        <div class="badge">🔧 What We Offer</div>
+        <h2 class="section-title">Comprehensive Water Solutions</h2>
+        <p class="section-subtitle">From installation to ongoing care — we handle everything so you can focus on what matters most: your family.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Service 1: Installation -->
+        <div class="service-card reveal delay-1">
+          <img
+            src="images/technician-install.png"
+            alt="Water purifier installation in rural home"
+            class="service-card-img"
+          />
+          <div class="service-card-body">
+            <div class="service-icon">🏗️</div>
+            <h3>Installation Service</h3>
+            <p>Our certified technicians install your purifier quickly and correctly — whether it's under the sink, wall-mounted, or counter-top. Completed in under 2 hours.</p>
+            <a href="register.html" class="service-link">Book Installation →</a>
+          </div>
+        </div>
+
+        <!-- Service 2: Maintenance -->
+        <div class="service-card reveal delay-2">
+          <img
+            src="images/filter-maintenance.png"
+            alt="Water purifier maintenance and service"
+            class="service-card-img"
+          />
+          <div class="service-card-body">
+            <div class="service-icon">🔩</div>
+            <h3>Annual Maintenance</h3>
+            <p>Keep your purifier running at peak performance with our scheduled AMC visits. We check all filters, seals, and electrical components every 3 months.</p>
+            <a href="register.html" class="service-link">Get AMC Plan →</a>
+          </div>
+        </div>
+
+        <!-- Service 3: Filter Replacement -->
+        <div class="service-card reveal delay-3">
+          <img
+            src="images/purifier-product.png"
+            alt="Water filter replacement service"
+            class="service-card-img"
+          />
+          <div class="service-card-body">
+            <div class="service-icon">🔄</div>
+            <h3>Filter Replacement</h3>
+            <p>We use only genuine, certified filters. Get a reminder when your filter is due and schedule a doorstep replacement at your convenience — same-day available.</p>
+            <a href="register.html" class="service-link">Replace Filter →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================
+       WHY CHOOSE US
+       ===================== -->
+  <section class="why-us" id="why-us">
+    <div class="container">
+      <div class="why-us-header reveal">
+        <div class="badge">⭐ Why Empathy</div>
+        <h2 class="section-title">Built for Bharat, Built with Care</h2>
+        <p class="section-subtitle">We're not just a business. We're a movement to ensure every person deserves clean water — regardless of where they live.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card reveal delay-1">
+          <div class="why-card-icon">🌾</div>
+          <h3>Rural Reach</h3>
+          <p>We operate in 200+ villages and small towns across 5 states where no other purifier company goes. Our service vans visit even the most remote areas.</p>
+        </div>
+        <div class="why-card reveal delay-2">
+          <div class="why-card-icon">💸</div>
+          <h3>Truly Affordable</h3>
+          <p>No-cost EMI available. Rental plans from ₹199/month. We believe clean water shouldn't be a luxury — it's a right for every Indian family.</p>
+        </div>
+        <div class="why-card reveal delay-3">
+          <div class="why-card-icon">🔬</div>
+          <h3>7-Stage Purification</h3>
+          <p>Our purifiers remove bacteria, viruses, heavy metals, and TDS — delivering water that meets WHO standards for safe drinking water purity.</p>
+        </div>
+        <div class="why-card reveal delay-4">
+          <div class="why-card-icon">⚡</div>
+          <h3>Fast Service</h3>
+          <p>48-hour installation guarantee. Same-day emergency support. Our technicians are trained and equipped to resolve any issue on the first visit.</p>
+        </div>
+        <div class="why-card reveal delay-5">
+          <div class="why-card-icon">🌱</div>
+          <h3>Eco Friendly</h3>
+          <p>Our water-efficient RO technology wastes 40% less water than conventional systems. We're committed to both your health and the planet's future.</p>
+        </div>
+        <div class="why-card reveal delay-1">
+          <div class="why-card-icon">🤝</div>
+          <h3>Community Trust</h3>
+          <p>We work with local panchayats and NGOs to spread awareness. Over 95% of our customers stay and renew — because results speak for themselves.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================
+       TESTIMONIALS
+       ===================== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="testimonials-header reveal">
+        <div class="badge">💬 Customer Stories</div>
+        <h2 class="section-title">Voices from the Village</h2>
+        <p class="section-subtitle">Real families, real stories — hear how Empathy Water has changed their lives.</p>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card reveal delay-1">
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">Before Empathy Water, we used to boil water every morning. Now our children drink safe water straight from the purifier. My daughter's stomach infections have completely stopped!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SR</div>
+            <div>
+              <div class="testimonial-name">Savitri Reddy</div>
+              <div class="testimonial-location">📍 Nalgonda, Telangana</div>
+              <div class="testimonial-stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal delay-2">
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">The technician was so polite and installed everything within an hour. The monthly charge is very less compared to the bottled water we used to buy. Best decision for my family.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">RM</div>
+            <div>
+              <div class="testimonial-name">Rajesh Mahato</div>
+              <div class="testimonient-location">📍 Dhanbad, Jharkhand</div>
+              <div class="testimonial-stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal delay-3">
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">Even in our small village, the Empathy team came on time. The water quality is excellent. My elders in the family say the water tastes sweeter than before. Very satisfied!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">PK</div>
+            <div>
+              <div class="testimonial-name">Priya Kumari</div>
+              <div class="testimonial-location">📍 Motihari, Bihar</div>
+              <div class="testimonial-stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================
+       CONTACT SECTION
+       ===================== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Info Side -->
+        <div class="contact-info reveal-left">
+          <div class="badge">📞 Get In Touch</div>
+          <h2 class="section-title">We're Here<br />to Help You</h2>
+          <p class="section-subtitle">
+            Have a question or need to book a service? Our friendly team speaks Hindi, Telugu, and English — and we never leave a message unanswered.
+          </p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-item-icon">📞</div>
+              <div class="contact-item-text">
+                <strong>Toll-Free Helpline</strong>
+                <span>1800-123-WATER (9283) &nbsp;|&nbsp; 24/7</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📧</div>
+              <div class="contact-item-text">
+                <strong>Email Support</strong>
+                <span>support@empathywater.in</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📍</div>
+              <div class="contact-item-text">
+                <strong>Headquarters</strong>
+                <span>Plot 42, Industrial Estate, Hyderabad, Telangana — 500032</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">⏰</div>
+              <div class="contact-item-text">
+                <strong>Service Hours</strong>
+                <span>Mon–Sat: 8:00 AM – 7:00 PM &nbsp;|&nbsp; Sunday on request</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Side -->
+        <div class="contact-form-card reveal-right">
+          <h3 style="font-family: var(--font-main); font-weight: 700; font-size: 1.15rem; margin-bottom: 24px; color: var(--text-dark);">Send Us a Message</h3>
+
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cName">Your Name *</label>
+                <input type="text" id="cName" placeholder="Ramesh Kumar" required />
+              </div>
+              <div class="form-group">
+                <label for="cPhone">Mobile Number</label>
+                <input type="tel" id="cPhone" placeholder="9876543210" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="cEmail">Email Address *</label>
+              <input type="email" id="cEmail" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="cSubject">Subject</label>
+              <select id="cSubject">
+                <option value="">Select a topic…</option>
+                <option value="installation">New Installation</option>
+                <option value="maintenance">Maintenance Service</option>
+                <option value="filter">Filter Replacement</option>
+                <option value="complaint">Complaint</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="cMessage">Message *</label>
+              <textarea id="cMessage" placeholder="Tell us how we can help you…" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit" style="width:100%; justify-content:center;">
+              Send Message 🚀
+            </button>
+          </form>
+
+          <div class="form-success" id="formSuccess">
+            ✅ Thank you! We've received your message and will get back within 24 hours.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================
+       FOOTER
+       ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid" style="grid-template-columns: 1.6fr 1fr 1fr 1fr 1.2fr;">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="./index.html" class="nav-logo">
+            <div class="logo-icon">💧</div>
+            <span>Empathy Water</span>
+          </a>
+          <p>Bringing clean, safe drinking water to every rural home in India. One village at a time, with care and empathy.</p>
+          <div class="footer-social">
+            <a href="https://wa.me/919876543210" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="YouTube">▶️</a>
+            <a href="#" aria-label="Instagram">📷</a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="./register.html">New Installation</a></li>
+            <li><a href="./register.html">AMC Plan</a></li>
+            <li><a href="./register.html">Filter Replacement</a></li>
+            <li><a href="./register.html">Emergency Repair</a></li>
+            <li><a href="./register.html">Water Testing</a></li>
+          </ul>
+        </div>
+
+        <!-- Account -->
+        <div class="footer-col">
+          <h4>Account</h4>
+          <ul>
+            <li><a href="./register.html">Register</a></li>
+            <li><a href="./login.html">Sign In</a></li>
+            <li><a href="./dashboard.html">Dashboard</a></li>
+            <li><a href="#contact">Support</a></li>
+            <li><a href="#contact">Feedback</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info (NEW) -->
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul style="gap: 14px;">
+            <li style="display:flex; align-items:flex-start; gap:10px;">
+              <span style="font-size:1rem; flex-shrink:0;">📞</span>
+              <span>
+                <strong style="display:block; color:rgba(255,255,255,0.9); font-size:0.82rem;">Phone</strong>
+                <a href="tel:+919876543210" style="color:rgba(255,255,255,0.65); font-size:0.82rem; transition:color 0.2s;" onmouseover="this.style.color='#72e8ef'" onmouseout="this.style.color='rgba(255,255,255,0.65)'">+91 98765 43210</a>
+              </span>
+            </li>
+            <li style="display:flex; align-items:flex-start; gap:10px;">
+              <span style="font-size:1rem; flex-shrink:0;">📧</span>
+              <span>
+                <strong style="display:block; color:rgba(255,255,255,0.9); font-size:0.82rem;">Email</strong>
+                <a href="mailto:support@empathywater.com" style="color:rgba(255,255,255,0.65); font-size:0.82rem; transition:color 0.2s; word-break:break-all;" onmouseover="this.style.color='#72e8ef'" onmouseout="this.style.color='rgba(255,255,255,0.65)'">support@empathywater.com</a>
+              </span>
+            </li>
+            <li style="display:flex; align-items:flex-start; gap:10px;">
+              <span style="font-size:1rem; flex-shrink:0;">💬</span>
+              <span>
+                <strong style="display:block; color:rgba(255,255,255,0.9); font-size:0.82rem;">WhatsApp</strong>
+                <a href="https://wa.me/919876543210" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.65); font-size:0.82rem; transition:color 0.2s;" onmouseover="this.style.color='#72e8ef'" onmouseout="this.style.color='rgba(255,255,255,0.65)'">+91 98765 43210 →</a>
+              </span>
+            </li>
+            <li style="display:flex; align-items:flex-start; gap:10px;">
+              <span style="font-size:1rem; flex-shrink:0;">⏰</span>
+              <span>
+                <strong style="display:block; color:rgba(255,255,255,0.9); font-size:0.82rem;">Hours</strong>
+                <span style="color:rgba(255,255,255,0.65); font-size:0.82rem;">Mon–Sat: 8AM – 7PM</span>
+              </span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <span>© 2025 Empathy Water Purifier. All rights reserved.</span>
+        <span>Made with 💙 for Rural India &nbsp;|&nbsp; <a href="tel:+919876543210" style="color:rgba(255,255,255,0.5); transition:color 0.2s;" onmouseover="this.style.color='#72e8ef'" onmouseout="this.style.color='rgba(255,255,255,0.5)'">📞 +91 98765 43210</a> &nbsp;|&nbsp; <a href="mailto:support@empathywater.com" style="color:rgba(255,255,255,0.5); transition:color 0.2s;" onmouseover="this.style.color='#72e8ef'" onmouseout="this.style.color='rgba(255,255,255,0.5)'">✉️ support@empathywater.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

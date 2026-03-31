@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In — Empathy Water Purifier</title>
+  <meta name="description" content="Sign in to your Empathy Water Purifier account to manage your services, book technicians, and track your water quality." />
+  <link rel="stylesheet" href="css/auth.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💧</text></svg>" />
+</head>
+<body>
+
+  <div class="auth-layout">
+
+    <!-- ===========================
+         LEFT: Visual Panel
+         =========================== -->
+    <div class="auth-visual">
+      <div class="auth-visual-bg" style="background-image: url('images/happy-family.png');"></div>
+      <div class="auth-visual-overlay"></div>
+
+      <div class="auth-visual-content">
+        <!-- Logo -->
+        <a href="./index.html" class="auth-logo">
+          <div class="logo-icon">💧</div>
+          <span>Empathy Water</span>
+        </a>
+
+        <!-- Main Body -->
+        <div class="auth-visual-body">
+          <h2>Welcome <span>Back!</span><br />Clean Water<br />Awaits You</h2>
+          <p>Sign back into your account to book a service, view your history, or manage your purifier plan with us.</p>
+
+          <div class="auth-features">
+            <div class="auth-feature">
+              <div class="auth-feature-icon">📋</div>
+              <div class="auth-feature-text">View your complete service history</div>
+            </div>
+            <div class="auth-feature">
+              <div class="auth-feature-icon">📅</div>
+              <div class="auth-feature-text">Book & reschedule services online</div>
+            </div>
+            <div class="auth-feature">
+              <div class="auth-feature-icon">🔔</div>
+              <div class="auth-feature-text">Get filter replacement reminders</div>
+            </div>
+            <div class="auth-feature">
+              <div class="auth-feature-icon">💬</div>
+              <div class="auth-feature-text">Chat directly with your technician</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial -->
+        <div class="auth-testimonial">
+          <p>"I love the dashboard. I can see when my next service is due and book it with one click. Very modern and easy to use even on my basic phone!"</p>
+          <div class="auth-testimonial-author">
+            <div class="auth-testimonial-avatar">AK</div>
+            <div class="auth-testimonial-info">
+              <strong>Amit Kumar Singh</strong>
+              <span>📍 Sitapur, Uttar Pradesh</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===========================
+         RIGHT: Form Panel
+         =========================== -->
+    <div class="auth-form-panel">
+      <div class="auth-form-wrapper">
+
+        <a href="./index.html" class="back-home">← Back to Home</a>
+
+        <div class="auth-form-header">
+          <div class="badge">🔐 Secure Login</div>
+          <h1>Sign In</h1>
+          <p>Access your Empathy Water account and manage your services.</p>
+        </div>
+
+        <!-- Alert area -->
+        <div class="auth-alert" id="loginAlert" role="alert"></div>
+
+        <form class="auth-form" id="loginForm" novalidate>
+
+          <!-- Email -->
+          <div class="form-group">
+            <label for="loginEmail">Email Address *</label>
+            <div class="input-icon-wrap">
+              <span class="input-icon">📧</span>
+              <input
+                type="email"
+                id="loginEmail"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <div class="form-error-msg" id="loginEmailErr"></div>
+          </div>
+
+          <!-- Password -->
+          <div class="form-group">
+            <label for="loginPassword">Password *</label>
+            <div class="input-icon-wrap">
+              <span class="input-icon">🔒</span>
+              <input
+                type="password"
+                id="loginPassword"
+                name="password"
+                placeholder="Your password"
+                autocomplete="current-password"
+                required
+              />
+              <button type="button" class="pass-toggle" aria-label="Show password">👁️</button>
+            </div>
+            <div class="form-error-msg" id="loginPasswordErr"></div>
+          </div>
+
+          <!-- Forgot Password -->
+          <a href="#" class="forgot-link" onclick="alert('Please contact support@empathywater.in to reset your password.'); return false;">
+            Forgot Password?
+          </a>
+
+          <!-- Remember me -->
+          <div class="form-check" style="margin-top: 12px; margin-bottom: 24px;">
+            <input type="checkbox" id="rememberMe" checked />
+            <label for="rememberMe">Keep me signed in on this device</label>
+          </div>
+
+          <button type="submit" class="btn-auth" id="loginBtn">
+            Sign In →
+          </button>
+
+        </form>
+
+        <!-- Demo Account Box -->
+        <div style="
+          background: var(--light-blue);
+          border: 1px solid var(--border);
+          border-radius: 12px;
+          padding: 16px;
+          margin-bottom: 20px;
+          font-size: 0.83rem;
+          color: var(--text-mid);
+          font-family: var(--font-main);
+        ">
+          <strong style="color: var(--primary); display:block; margin-bottom:6px;">💡 New user?</strong>
+          Register first to create an account, then sign in here with your email and password.
+        </div>
+
+        <div class="auth-switch">
+          Don't have an account? <a href="./register.html">Create Account →</a>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>
